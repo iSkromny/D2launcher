@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:21:04Z",
+  "updated_at": "2026-12-11T03:12:25Z",
   "total_releases": 7,
   "total_downloads": 1250,
   "releases": [
@@ -89,7 +89,7 @@
     }
   ],
   "daily_downloads": {
-    "2026-12-10": {
+    "2026-12-11": {
       "D2launcher_v2.0.0.0l.zip": 0,
       "D2launcher_v2.0.0.0h.zip": 0,
       "slasher_mns_2_4.zip": 0,
