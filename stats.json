@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T12:16:39Z",
+  "updated_at": "2026-12-16T21:37:27Z",
   "total_releases": 7,
-  "total_downloads": 1254,
+  "total_downloads": 1255,
   "releases": [
     {
       "id": 305539360,
@@ -31,11 +31,11 @@
       "id": 303119932,
       "tag_name": "smns2.4.004zip",
       "created_at": "2026-03-30T08:24:28Z",
-      "downloads": 748,
+      "downloads": 749,
       "assets": [
         {
           "name": "slasher_mns_2_4.zip",
-          "downloads": 748
+          "downloads": 749
         }
       ]
     },
@@ -92,7 +92,7 @@
     "2026-12-16": {
       "D2launcher_v2.0.0.0l.zip": 0,
       "D2launcher_v2.0.0.0h.zip": 0,
-      "slasher_mns_2_4.zip": 0,
+      "slasher_mns_2_4.zip": 1,
       "D2launcher_v1.4.0.3l.zip": 0,
       "D2launcher_v1.4.0.3h.zip": 0,
       "D2launcher.exe": 0
